@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1200" viewBox="0 0 1800 1200" role="img" aria-label="Stage LED wall placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#05070B"/>
+      <stop offset="0.52" stop-color="#08111F"/>
+      <stop offset="1" stop-color="#030509"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="65%" cy="34%" r="46%">
+      <stop offset="0" stop-color="#35B7FF" stop-opacity=".62"/>
+      <stop offset=".45" stop-color="#1E7BFF" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#05070B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1800" height="1200" fill="url(#bg)"/>
+  <rect width="1800" height="1200" fill="url(#glow)"/>
+  <g opacity=".74">
+    <path d="M190 820h1420v70H190z" fill="#0B1422"/>
+    <path d="M310 430h1180v330H310z" fill="#101722" stroke="#2E70C8" stroke-opacity=".48" stroke-width="2"/>
+    <g fill="#1E7BFF" opacity=".28">
+      <rect x="340" y="460" width="68" height="42" rx="4"/>
+      <rect x="424" y="460" width="68" height="42" rx="4"/>
+      <rect x="508" y="460" width="68" height="42" rx="4"/>
+      <rect x="592" y="460" width="68" height="42" rx="4"/>
+      <rect x="676" y="460" width="68" height="42" rx="4"/>
+      <rect x="760" y="460" width="68" height="42" rx="4"/>
+      <rect x="844" y="460" width="68" height="42" rx="4"/>
+      <rect x="928" y="460" width="68" height="42" rx="4"/>
+      <rect x="1012" y="460" width="68" height="42" rx="4"/>
+      <rect x="1096" y="460" width="68" height="42" rx="4"/>
+      <rect x="1180" y="460" width="68" height="42" rx="4"/>
+      <rect x="1264" y="460" width="68" height="42" rx="4"/>
+      <rect x="1348" y="460" width="68" height="42" rx="4"/>
+    </g>
+    <path d="M250 315h1300" stroke="#35B7FF" stroke-opacity=".42" stroke-width="3"/>
+    <path d="M340 315v510M1460 315v510" stroke="#5A96FF" stroke-opacity=".34" stroke-width="3"/>
+    <path d="M475 300l-110 520M1325 300l110 520" stroke="#5A96FF" stroke-opacity=".22" stroke-width="2"/>
+    <circle cx="520" cy="350" r="44" fill="#35B7FF" opacity=".24"/>
+    <circle cx="900" cy="335" r="52" fill="#1E7BFF" opacity=".28"/>
+    <circle cx="1280" cy="350" r="44" fill="#35B7FF" opacity=".24"/>
+    <path d="M520 390L300 860M900 390L860 860M1280 390l230 470" stroke="#35B7FF" stroke-opacity=".20" stroke-width="24"/>
+  </g>
+</svg>
+
